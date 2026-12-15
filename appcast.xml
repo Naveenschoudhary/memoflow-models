@@ -5,6 +5,18 @@
     <link>https://memoflow.app</link>
     <description>MemoFlow updates</description>
     <item>
+      <title>MemoFlow 0.9.1</title>
+      <pubDate>Tue, 15 Dec 2026 04:34:05 +0000</pubDate>
+      <sparkle:version>0.9.1</sparkle:version>
+      <sparkle:shortVersionString>0.9.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:releaseNotesLink>https://github.com/Naveenschoudhary/memoflow-models/releases/tag/v0.9.1</sparkle:releaseNotesLink>
+      <enclosure
+        url="https://github.com/Naveenschoudhary/memoflow-models/releases/download/v0.9.1/MemoFlow-0.9.1.dmg"
+        sparkle:edSignature="Zj1a5MWE59c9K2+QPQl/8/q77BeCrUCBeU7RdTE3+2uV7zTvWZ+w+m3WG7pghRnJUyQyaR8E9H9hRS0X4hkDDw==" length="27648260"
+        type="application/octet-stream"/>
+    </item>
+    <item>
       <title>MemoFlow 0.9.0</title>
       <pubDate>Mon, 14 Dec 2026 16:05:54 +0000</pubDate>
       <sparkle:version>0.9.0</sparkle:version>
